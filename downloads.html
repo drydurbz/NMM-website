@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NMM downloads, release information, setup instructions, and individual official resource files.">
+  <title>Downloads | Neologic Markup Manager</title>
+  <link rel="stylesheet" href="assets/css/GPTStyle.css">
+</head>
+<body>
+<header class="site-header"><div class="container nav-wrap">
+  <a class="brand" href="index.html"><span>&lt;</span>NMM<span>&gt;</span></a>
+  <nav class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="documentation.html">Documentation</a><a href="pricing.html">Pricing</a><a href="downloads.html" aria-current="page">Downloads</a><a href="connect.html">Connect</a></nav>
+  <a class="footer-jump" href="#footer" aria-label="Jump to legal disclaimer in footer">&lt;/&gt;</a><script src="assets/js/site.js" defer></script>
+</div></header>
+<main class="container">
+  <section class="section" aria-labelledby="downloads-title">
+    <p class="eyebrow">NMM releases and resources</p>
+    <h1 id="downloads-title">Downloads</h1>
+    <p class="download-intro">Linux-first development, with cross-platform compatibility expected. NMM uses Node.js to run its JavaScript-based manager and compiler. Release packages and official resource downloads will be posted here as they become available.</p>
+    <div class="release-grid">
+      <article class="release-box"><span class="release-state">Release package 12/06/2026</span><h2>Version 1.5</h2><p>Free, file-based alias management and local HTML composition. The planned Free feature set includes full CSS and Tailwind CDN compatibility.</p><div class="release-action"><a class="brand" href="https://github.com/drydurbz/Neologic-Markup-Manager/releases/download/v1.5-beta/Nmmv150-beta.tar.gz"><span class="resource-pending">Download NMMv150-beta.tar.gz</span></a><br><br><a class="brand" href="https://github.com/drydurbz/Neologic-Markup-Manager/releases/download/v1.5-beta/NMMv150-beta.zip"><span class="resource-pending">Download NMMv150-beta.zip</span></a></div></article>
+      <article class="release-box"><span class="release-state">Planned</span><h2>Version 2.0</h2><p>Graphical manager workflow, with optional Professional and Team extensions and planned Tailwind CLI integration and Traditional .CSS file creating for Professional stylesheet generation.</p><div class="release-action"><span class="resource-pending">Download NMMv2-basic coming soon...</span></div></article>
+      <article class="release-box"><span class="release-state">Future release</span><h2>Version 2.5</h2><p>Reserved for a future release. Features and availability will be announced when defined.</p><div class="release-action"><span class="resource-pending">Download not yet available</span></div></article>
+    </div>
+  </section>
+  <section class="download-note" aria-labelledby="getting-started"><h2 id="getting-started">Requirements and getting started</h2>
+    <p>Install Node.js and extract the NMM package. From the directory containing <code>NeologicMarkupManager.js</code>, launch the manager with:</p>
+    <pre><code>node NeologicMarkupManager.js</code></pre>
+    <p>Use the manager's README/help menu option to display the included README and usage instructions. NMM is developed Linux-first; other operating systems are intended to be supported, but compatibility should be verified against each release.</p>
+  </section>
+  <section class="section" aria-labelledby="github-title" id="github-project">
+    <p class="eyebrow">Source and releases</p>
+    <h2 id="github-title">NMM on GitHub</h2>
+    <div class="github-panel" data-github-repo="drydurbz/Neologic-Markup-Manager">
+      <div class="github-panel-head">
+        <div><p class="github-kicker">Official project repository</p><h3>Neologic Markup Manager</h3><p>Browse the source, follow development, and check published releases.</p></div>
+        <span class="github-availability" id="github-availability">Repository link pending</span>
+      </div>
+      <div class="github-stats" aria-label="GitHub repository information">
+        <div><span>Latest release</span><strong id="github-release">Not connected</strong></div>
+        <div><span>Stars</span><strong id="github-stars">—</strong></div>
+        <div><span>Forks</span><strong id="github-forks">—</strong></div>
+      </div>
+      <p class="github-panel-foot"><span id="github-status">Repository details will appear here once the official GitHub URL is configured.</span> <a id="github-repo-link" hidden rel="noopener noreferrer" target="_blank">View repository</a></p>
+    </div>
+  </section>
+  <section class="section" aria-labelledby="resources-title">
+    <p class="eyebrow">Individual file recovery</p><h2 id="resources-title">Resources</h2>
+    <p class="section-intro">Retrieve official NMM files independently without downloading the entire project. Each published file will have its own download link and SHA-256 checksum for integrity verification.</p>
+    <div class="resource-group"><h3>Official Vocabularies</h3><p>Download and restore supported alias vocabulary files individually.</p>
+      <div class="resource-entry"><div><strong>Vocabulary — filename to be announced</strong><small>SHA-256: <code>Pending publication</code></small></div><span class="resource-pending">Download pending</span></div>
+    </div>
+    <div class="resource-group"><h3>Official Contexts</h3><p>Download and restore official context configurations individually.</p>
+      <div class="resource-entry"><div><strong>Context — filename to be announced</strong><small>SHA-256: <code>Pending publication</code></small></div><span class="resource-pending">Download pending</span></div>
+    </div>
+    <div class="resource-group"><h3>Official Snippets</h3><p>Download and restore official reusable snippet files individually.</p>
+      <div class="resource-entry"><div><strong>Snippet — filename to be announced</strong><small>SHA-256: <code>Pending publication</code></small></div><span class="resource-pending">Download pending</span></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" id="footer"><div class="container"><span>Neologic Markup Manager</span><span>From Imagination To Implementation.</span><p class="legal-disclaimer"><strong>Legal Disclaimer.</strong> Neologic Markup Manager (NMM) is provided as-is, without warranties of any kind. Users are responsible for reviewing, testing, and validating generated HTML, configurations, and other outputs before use. NMM's developers are not liable for damages arising from its use, to the extent permitted by applicable law. The full legal disclaimer will be published on the <a href="documentation.html">Documentation</a> page.</p></div></footer>
+<script>
+/* Set data-github-repo on #github-project .github-panel to OWNER/REPO to enable live public metadata. */
+(() => {
+  const panel = document.querySelector('.github-panel[data-github-repo]');
+  if (!panel) return;
+  const repo = panel.dataset.githubRepo.trim();
+  if (!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repo)) return;
+  const api = `https://api.github.com/repos/${repo}`;
+  const repoLink = document.getElementById('github-repo-link');
+  repoLink.href = `https://github.com/${repo}`;
+  repoLink.hidden = false;
+  document.getElementById('github-availability').textContent = 'Public repository';
+  const getJson = async url => {
+    const response = await fetch(url, {headers: {Accept: 'application/vnd.github+json'}});
+    if (!response.ok) throw new Error(`GitHub HTTP ${response.status}`);
+    return response.json();
+  };
+  Promise.allSettled([getJson(api), getJson(`${api}/releases?per_page=1`)]).then(([info, release]) => {
+    if (info.status === 'fulfilled') {
+      document.getElementById('github-stars').textContent = info.value.stargazers_count.toLocaleString();
+      document.getElementById('github-forks').textContent = info.value.forks_count.toLocaleString();
+      document.getElementById('github-status').textContent = 'Live repository information from GitHub.';
+    } else {
+      document.getElementById('github-status').textContent = 'GitHub information is temporarily unavailable; use the repository link.';
+    }
+    document.getElementById('github-release').textContent =
+  release.status === 'fulfilled' && release.value.length
+    ? release.value[0].tag_name
+    : 'No published release';
+  });
+})();
+</script>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
