@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="See how Neologic Markup Manager v2.0 Basic uses aliases, snippets and CSS generation to compile HTML.">
+  <title>How NMM Works | Neologic Markup Manager</title>
+  <link rel="stylesheet" href="assets/css/GPTStyle.css">
+  <style>
+    /* Page-specific layout; site colors and navigation come from GPTStyle.css. */
+    .workflow-hero{padding:22px 0 14px}
+    .workflow-hero .lead{margin:14px 0 22px}
+    .workflow-step{margin:30px 0 38px;padding:clamp(18px,3vw,28px);background:var(--panel);border:1px solid var(--line);border-radius:16px}
+    .step-heading{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+    .step-number{display:inline-grid;place-items:center;width:35px;height:35px;flex-shrink:0;border-radius:50%;background:var(--accent);color:var(--bg);font-weight:800}
+    .step-heading h2{margin:0;font-size:1.3rem}
+    .workflow-step p,.workflow-note p{line-height:1.7;color:var(--muted)}
+    .workflow-step figure{margin:20px 0 0}
+    .workflow-step img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
+    .workflow-step figcaption{font-size:.86rem;color:var(--muted);margin-top:10px;line-height:1.5}
+    .workflow-note{border:1px solid var(--line);border-radius:14px;padding:22px;margin:28px 0;background:var(--panel)}
+    .workflow-note h2{font-size:1.15rem;margin:0 0 8px}
+    .workflow-note p:last-child{margin-bottom:0}
+    .workflow-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:18px}
+    .workflow-actions .secondary-link{color:var(--accent);text-underline-offset:3px;font-weight:600}
+    .theme-key{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .theme-key span{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--muted);font-size:.86rem}
+    .theme-key i{display:inline-block;width:12px;height:12px;border-radius:50%;border:1px solid #8994a5}
+    .theme-light{background:#d4d8de}.theme-dark{background:#10141d}.theme-standard{background:#38556d}
+  </style>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><img src="assets/images/NMM-nav.png" loading="lazy" alt="NMM nav img"></a>
+      <a class="button" href="downloads.html">DOWNLOADS</a>
+    </div>
+  </header>
+  <main class="container">
+    <section class="workflow-hero" aria-labelledby="page-title">
+      <p class="eyebrow">Neologic Markup Manager · v2.0 Basic (Free)</p>
+      <img src="assets/images/glow-long.png" loading="lazy" alt="glow bar long">
+      <h1 id="page-title">From aliases to compiled HTML</h1>
+      <p class="lead">NMM lets you define your own markup vocabulary, reuse snippets, and compile a <code>.mup</code> composition into HTML. These three screenshots show that workflow in the desktop application.<br>
+      The download comes with project testing files loaded, this example is by default configured into the provided files. After understanding how it works, users are encouraged to fully modify the files to increase coding efficiency.</p>
+    </section>
+
+    <section class="workflow-step" aria-labelledby="step-1">
+      <div class="step-heading"><span class="step-number" aria-hidden="true">1</span><h2 id="step-1">Define and manage aliases</h2></div>
+      <p>In the <strong>Vocabulary</strong> manager, aliases associate user-chosen names with HTML tags, attributes, classes, and parameters. The screenshot shows the selected <code>Html-en</code> alias, which resolves to an HTML element with <code>lang="en"</code>. The vocabulary is stored in <code>aliases.mup</code> and built into the registry used during compilation.</p>
+      <figure><img src="assets/images/examples/vocablightmode.png" width="1600" height="900" loading="lazy" alt="NMM Vocabulary manager in Light theme, with Html-en selected and its tag, category, and language attribute displayed."><figcaption>Screenshot 1 · Vocabulary manager · Light application theme</figcaption></figure>
+    </section>
+
+    <section class="workflow-step" aria-labelledby="step-2">
+      <div class="step-heading"><span class="step-number" aria-hidden="true">2</span><h2 id="step-2">Reuse snippets and generate CSS</h2></div>
+      <p>The <strong>Snippets</strong> manager stores reusable content that can be inserted into a composition. The screenshot shows the <code>GPTStyle-multi</code> snippet containing a CSS <code>&lt;style&gt;</code> block. Using <strong>Compile CSS</strong>, NMM generates a standalone stylesheet; the confirmation shows <code>compile/output/GPTStyle-multi.css</code>.</p>
+      <figure><img src="assets/images/examples/csscompiledarkmode.png" width="1600" height="900" loading="lazy" alt="NMM Snippets manager in Dark theme, showing GPTStyle-multi CSS and a successful CSS compiled confirmation dialog."><figcaption>Screenshot 2 · Snippets manager and CSS generation · Dark application theme</figcaption></figure>
+    </section>
+
+    <section class="workflow-step" aria-labelledby="step-3">
+      <div class="step-heading"><span class="step-number" aria-hidden="true">3</span><h2 id="step-3">Compile the composition into HTML</h2></div>
+      <p>On the <strong>Compile</strong> page, the left panel contains the working <code>.mup</code> composition, including alias calls and snippet references. The right panel displays the generated HTML after NMM resolves them. This example compiles the markup for NMM's plans and pricing page.</p>
+      <figure><img src="assets/images/examples/htmlcompilestandardmode.png" width="1600" height="900" loading="lazy" alt="NMM Compile page in Standard theme, showing a .mup plans and pricing composition on the left and generated HTML on the right."><figcaption>Screenshot 3 · Working composition and generated HTML · Standard application theme</figcaption></figure>
+    </section>
+    <aside class="workflow-note" aria-labelledby="results-title"><a class="button" href="pricing.html">See the result</a><br><img src="assets/images/glow-short.png" loading="lazy" alt="glow bar short">
+      <p>Our current <a href="pricing.html" style="color:var(--accent)">pricing page</a> is the working browser example produced by the composition shown in screenshot 3.</p>
+    </aside>
+    <aside class="workflow-note" aria-labelledby="themes-title">
+      <img src="assets/images/closing-mini.png" loading="lazy" alt="*"><br>
+      <img src="assets/images/glow-short.png" loading="lazy" alt="glow bar short">
+      <p>The screenshots show three built-in NMM application themes. The colors illustrate the desktop interface's appearance options; they do not represent different compilation modes or different website outputs.</p>
+      <div class="theme-key" aria-label="Application themes"><span><i class="theme-light" aria-hidden="true"></i>Light · Screenshot 1</span><span><i class="theme-dark" aria-hidden="true"></i>Dark · Screenshot 2</span><span><i class="theme-standard" aria-hidden="true"></i>Standard · Screenshot 3</span></div>
+    </aside>
+  </main>
+  <footer class="site-footer"><div class="container"><span>Neologic Markup Manager · From Imagination To Implementation</span><a class="footer-jump" href="#top" aria-label="Back to top">↑</a></div></footer>
+</body>
+</html>
